@@ -20,7 +20,7 @@
 
 ## 💼 Work Experience  
 
-### **Full-Stack Developer @ Veta Virtual** *(May 2025 – Present)*  
+### **Software Engineer I, Full-Stack @ Veta Virtual** *(Jan 2026 – Present; part-time Junior Full Stack Developer May 2025 – Jan 2026)*  
 - Built and maintain a **multi-tenant React + Node.js analytics platform** serving **100+ clients** over **~20K calls/month**: billing, call records, sentiment analysis, AI summarization, transcription, and auto-QA.  
 - Engineered an **automated call-QA pipeline** (transcription, pass/fail scoring, daily reports) that replaced hours of manual review.  
 - Led the **Five9 migration** from per-client local syncs to a single cloud-hosted syncer behind an internal API.  

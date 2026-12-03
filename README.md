@@ -1,73 +1,90 @@
 # Hi there, I'm Mohammad Al-Qasem 👋  
-**Software Developer | QA Engineer | Cybersecurity Enthusiast**  
+**Full-Stack Developer | QA Automation | Open Source Contributor**  
 
-🚀 Passionate about software engineering, automation testing, and cybersecurity.  
-🎓 **Honors BSc in Computer Science** | **University of Toronto - Scarborough** (Co-op)  
-🏆 U of T International Award Scholarship | Top 0.5% of IB Diploma Performers  
+🚀 I build multi-tenant web platforms, integrations, and AI-powered features with React, Node.js, and TypeScript.  
+🎓 **Honors BSc in Computer Science (Co-op), Information Systems Stream** | **University of Toronto Scarborough**  
+🏆 U of T International Award Scholarship | Top 0.5% of IB Diploma performers globally (44/45)  
+🌐 Portfolio: **[alqasem.dev](https://alqasem.dev)**  
 
 ---
 
 ## 🔧 Tech Stack  
-**Languages:** Python | C | C++ | Java | Swift | Kotlin | JavaScript  
-**Databases:** SQL | MongoDB | PostgreSQL  
-**Tools & Platforms:** Docker | AWS | GCP | Git | Jenkins | Selenium | Cypress | Appium | XCode | Visual Studio | Jira  
-**Operating Systems:** Linux | MacOS | Windows | Android OS | iOS  
+**Languages:** JavaScript | TypeScript | Python | Java | C | C++ | Swift | Kotlin | SQL | Solidity  
+**Frameworks & Libraries:** React.js | Node.js | Express.js | Next.js | Tailwind CSS | Recharts | Chart.js | Hardhat | ethers.js  
+**Databases:** MongoDB | PostgreSQL  
+**APIs & Integrations:** REST | Twilio | Stripe | Five9 | MCP (Model Context Protocol)  
+**Tools & Platforms:** Git | Docker | AWS | GCP | Jenkins | Jira | Figma | Postman  
+**Testing:** Selenium | Cypress | Appium | Cucumber | JUnit  
 
 ---
 
 ## 💼 Work Experience  
 
+### **Full-Stack Developer @ Veta Virtual** *(May 2025 – Present)*  
+- Built and maintain a **multi-tenant React + Node.js analytics platform** serving **100+ clients** over **~20K calls/month**: billing, call records, sentiment analysis, AI summarization, transcription, and auto-QA.  
+- Engineered an **automated call-QA pipeline** (transcription, pass/fail scoring, daily reports) that replaced hours of manual review.  
+- Led the **Five9 migration** from per-client local syncs to a single cloud-hosted syncer behind an internal API.  
+- Built **internal MCP servers** for an automated payment pipeline that keeps billing logic in-house and uses Stripe only as the payment processor.  
+- Built **Twilio SMS integrations** with bulk scheduling, queue management, and emergency cancellation flows.  
+
 ### **QA Automation Engineer @ theScore** *(Jan 2023 – Sep 2023)*  
-- Developed **automated test suites** for large-scale distributed systems.  
-- Worked on **live betting APIs**, ensuring real-time accuracy for cash-out and market updates.  
-- Deployed CI/CD pipelines, reducing deployment errors by **30%**.  
-- Integrated Selenium & Cypress for test automation, improving efficiency.  
+- Built and maintained **automated QA scripts** for theScore's mobile app on emulated devices for every release candidate.  
+- Authored **Jenkins-integrated smoke test suites** on every pull-request merge for an engineering team of **50+**.  
+- Maintained end-to-end coverage with **Selenium & Appium**; tracked defects in Jira and reviewed PRs for testability.  
 
-### **Residence Advisor @ University of Toronto Scarborough** *(Apr 2024 – Present)*  
-- Provided **on-call support for 1,000+ students**, responding to emergencies.  
-- Hosted **monthly student events** with 100+ attendees.  
+### **University of Toronto Scarborough**  
+- **Exam Invigilator** *(Sep 2024 – Dec 2025)*: supervised large-scale exams under academic integrity policies.  
+- **Residence Advisor** *(Apr 2024 – Apr 2025)*: on-call support for **1,000+ students** and monthly events for **100+** students.  
 
-### **Exam Invigilator @ University of Toronto Scarborough** *(Sep 2024 – Present)*  
-- Ensured compliance with academic integrity policies.  
-- Managed logistics for large-scale exams.  
+---
+
+## 🌍 Open Source  
+
+### **[Apache Superset – Gradient Toggle](https://github.com/apache/superset/pull/36280)** *(merged Dec 2025)*  
+🛠 **Tech:** TypeScript | React  
+- Added a **"Use gradient" toggle** to the Table chart's conditional formatting (+308 LoC, 7 files), kept backward compatible with saved charts and dashboards.  
 
 ---
 
 ## 🚀 Technical Projects  
 
-### **[Dotcoin – Blockchain-Based Cryptocurrency](https://github.com/mohammadqassim12/Dotcoin)**  
+### **Fieldlane – Service Operations Platform** *(2026)*  
+🛠 **Tech:** Next.js | TypeScript | React | PostgreSQL  
+- Reusable booking and operations core with an **embeddable customer request flow** and a **mobile-ready operator dashboard** for availability, bookings, and rescheduling.  
+
+### **[DEX Aggregator](https://github.com/mohammadqassim12/Dex_Aggregator)** *(2025)*  
+🛠 **Tech:** Solidity | Hardhat | TypeScript | ethers.js | React  
+- Quotes **WETH ↔ USDC** swaps across **Uniswap V3 and Sushiswap** and **splits the route** across both pools for a better total fill.  
+
+### **[Dotcoin – Blockchain-Based Cryptocurrency](https://github.com/mohammadqassim12/Dotcoin)** *(2025)*  
 🛠 **Tech:** JavaScript | Node.js | Keccak256 | Base58 | UTXO Model  
-- Developed a **UTXO-based blockchain** with **one-time address enforcement** for enhanced security.  
-- Implemented **server-side transaction validation**, ensuring integrity before inclusion in the blockchain.  
-- Built a **custom mining mechanism** using **Keccak256 hashing & Base58 encoding** for block validation.  
-- Developed **client-side wallet functionalities**, allowing users to **create accounts, check balances, and transfer funds**.
+- **UTXO-based blockchain** with one-time address usage, double-spend prevention, proof-of-work mining, and a **BIP39-encrypted wallet**.  
 
-### **[Pursuiter – AI-Powered Job Application Platform](https://github.com/mohammadqassim12/Pursuiter)**  
+### **[Pursuiter – AI-Powered Job Application Platform](https://github.com/mohammadqassim12/Pursuiter)** *(2024)*  
 🛠 **Tech:** MongoDB | Express.js | React.js | Node.js  
-- Engineered **AI-driven applicant filtering**, reducing screening time by **40%**.  
-- Built a secure authentication system with **JWT & bcrypt**.  
-- Optimized **MongoDB queries**, improving performance by **50%**.  
+- Full-stack MERN job platform with **AI-driven applicant filtering**, **JWT & bcrypt** authentication, and MongoDB indexing.  
 
-### **[GRAFFIT – C-Based Social Media Network](https://github.com/mohammadqassim12/GRAFFIT)**  
+### **[Stockfolio](https://github.com/mohammadqassim12/C43-Project)** *(2024)*  
+🛠 **Tech:** Node.js | Express | PostgreSQL | EJS | Chart.js  
+- Stock portfolio app with a social layer: friend graphs, reviews, and **public / private / shared** stock lists enforced server-side.  
+
+### **[Yahoo Homepage Redesign](https://github.com/mohammadqassim12/Yahoo-Homepage-Redesign)** *(2024)*  
+🛠 **Tech:** Figma | HCI  
+- High-fidelity prototype with accessibility options and customizable widgets, refined with usability testing and **Nielsen's 10 Heuristics**.  
+
+### **[GRAFFIT – C-Based Social Media Network](https://github.com/mohammadqassim12/GRAFFIT)** *(2022)*  
 🛠 **Tech:** C | Data Structures | Graph Algorithms  
-- Designed a **network for 300+ users** with friend suggestions & brand following.  
-- Implemented **graph adjacency matrices & linked lists**, improving data retrieval speed by **35%**.  
-
-### **[Special Number Operator](https://github.com/mohammadqassim12/Special-Number-Operator)**  
-🛠 **Tech:** Java | OOP | JUnit  
-- Implemented **inheritance & interfaces** following SOLID principles.  
-- Built **custom exceptions** for robust error handling.  
+- Social network for **300+ users** with friend suggestions, brand following, and mutual-friend tracking using adjacency matrices and linked lists.  
 
 ---
 
-## 🔒 Cybersecurity Research & Achievements  
-- Developed an **AES decryption attack** to analyze encrypted images.  
-- Implemented **SSL stripping & ARP poisoning** attacks to demonstrate network vulnerabilities.  
-- Engineered an **XSS attack detection framework** for real-time security assessments.  
-- Conducted research on **SQL Injection, TLS flaws, and authentication bypass risks**.  
+## 🔒 Cybersecurity Coursework  
+- Lab demonstrations in **AES decryption, SSL stripping, ARP poisoning / MITM, SQL injection, XSS detection, TLS 1.3 simulation, and GPG key spoofing**.  
+- Tooling: Nmap, Metasploit, OpenVAS, Wireshark, Burp Suite, Scapy.  
 
 ---
 
 ## 📫 Let's Connect  
+[![Portfolio](https://img.shields.io/badge/Portfolio-alqasem.dev-2ea44f?style=flat&logo=vercel)](https://alqasem.dev)  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammad%20Al--Qasem-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/mohammadqasemm/)  
-[![GitHub](https://img.shields.io/badge/GitHub-mohammadqassim12-black?style=flat&logo=github)](https://github.com/mohammadqassim12)  
+[![GitHub](https://img.shields.io/badge/GitHub-mohammadqassim12-black?style=flat&logo=github)](https://github.com/mohammadqassim12)
